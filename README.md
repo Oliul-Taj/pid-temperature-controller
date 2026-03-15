@@ -4,7 +4,7 @@ A closed-loop heater controller built around an Arduino Nano. A DS18B20 reads th
 
 Circuit and PCB designed in July 2025, firmware and documentation finished in March 2026.
 
-The source code and project documents are not public because this work was done for someone else. This repo only shows what the project does, my part in it and some images.
+The firmware source code is not public because this work was done for someone else. This repo only shows what the project does, my part in it and some images.
 
 ![Schematic](images/schematic.png)
 
@@ -30,3 +30,11 @@ Firmware notes:
 
 ## My part
 Reworked and debugged the firmware, tuned the PID loop, drew the schematic and PCB, and wrote the documentation and troubleshooting guide.
+
+## Documentation
+- [Temperature PID controller: documentation and troubleshooting report (PDF, 10 pages)](docs/temperature-pid-documentation.pdf): component list, firmware structure, PID tuning (kp = 75, ki = 1.5, kd = 25), the bugs found and fixed, circuit safety recommendations and Arduino upload troubleshooting on Linux.
+
+## PCB layers
+| Controller board, bottom copper | Controller board, silkscreen | Natural convection board, bottom copper | Natural convection board, silkscreen |
+|---|---|---|---|
+| ![](images/pcb-bottom-layer.png) | ![](images/pcb-silkscreen.png) | ![](images/natural-heat-bottom-layer.png) | ![](images/natural-heat-silkscreen.png) |
