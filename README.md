@@ -14,6 +14,12 @@ Circuit and PCB designed in July 2025; firmware and documentation finished in Ma
   <img src="images/schematic.png" width="760" alt="PID Temperature Controller schematic">
 </p>
 
+## Status and comparison
+
+- **Status:** Completed hardware teaching rig and PCB documentation; not deployed as a public service.
+- **Collaboration:** Collaboration is invited — open an issue or pull request, or reach out via my [GitHub profile](https://github.com/Oliul-Taj).
+- **Comparison:** Compared to closed off-the-shelf DIN controllers like [Inkbird](https://inkbird.com/) or library-only firmware like [Arduino-PID-Library](https://github.com/br3ttb/Arduino-PID-Library), this repo documents a full open hardware rig (Arduino Nano, DS18B20, IRLB8721 MOSFET PWM drive, OLED, and potentiometer setpoint) built for classroom heat-transfer experiments.
+
 ## Hardware details
 | Part | Role |
 |---|---|
